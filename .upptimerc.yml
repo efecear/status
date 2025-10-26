@@ -1,36 +1,129 @@
 # Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
+owner: efecear # Your GitHub organization or username, where this repository lives
 repo: upptime # The name of this repository
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Test Broken Site
-    url: https://thissitedoesnotexist.koj.co
-  - name: IPv6 test
-    url: forwardemail.net
-    port: 80
+  - name: efece.ar
+    url: https://www.efece.ar
+    icon: https://efece.ar/wp-content/uploads/efece.ar_.icon_-150x150.jpg
+  - name: Jorge Retamoza Web
+    url: https://www.retamoza.com.ar
+  - name: Sandra Luna
+    url: https://www.sandraluna.com.ar
+    icon: https://www.sandraluna.com.ar/wp-content/uploads/2021/04/apple-touch-icon-57x57-precomposed1.png
+  - name: Afip Api Facturador
+    url: https://afip.dev    
+  - name: UTT Nodo Morón
+    url: https://www.uttnodomoron.com.ar
+  - name: Tierra Firme
+    url: https://www.tierrafirmenodoutt.com.ar
+    icon: https://www.tierrafirmenodoutt.com.ar/wp-content/uploads/tierra-firme.png
+  - name: Maia Noe
+    url: https://www.maianoe.com.ar
+  - name: Nodo UTT Ramos Mejia
+    url: https://www.uttnodoramosmejia.com.ar
+  - name: Nodo Monte Castro
+    url: https://www.nodomontecastro.com.ar
+
+
+
+  - name: DNS-1
     check: "tcp-ping"
-    ipv6: true
+    url: ns3.hostmar.com
+    port: 53
+    icon: https://raw.githubusercontent.com/testdasi/simple-dns-doh/master/DNS-icon.png
+  - name: DNS-2
+    check: "tcp-ping"
+    url: ns4.hostmar.com
+    port: 53
+    icon: https://raw.githubusercontent.com/testdasi/simple-dns-doh/master/DNS-icon.png
+  - name: DNS-3
+    check: "tcp-ping"
+    url: 94.140.14.141
+    port: 53
+    icon: https://raw.githubusercontent.com/testdasi/simple-dns-doh/master/DNS-icon.png
+    
+    
+
+assignees:
+  - efecear
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
   # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
-  navbar:
-    - title: Status
-      href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
+  cname: estado.efece.ar
+  baseUrl: 
+  logoUrl: https://efece.ar/wp-content/uploads/efece.ar_.icon_-150x150.jpg
+  name: Estado de Servicios efece.ar 📣 Comunicación Digital
+  introTitle: "Monitor de actividad en tiempo real. "
+  introMessage: Nos encargamos de todos los aspectos técnicos para brindarte soluciones. Aquí el estado del servicio con **datos en tiempo real**. Si tienes un incidente/inconveniente que aún no está reportado puedes [escribinos](https://efece.ar/#contact).
+  theme: light
+  favicon: https://efece.ar/wp-content/uploads/efece.ar_.icon_-150x150.jpg
+  faviconSvg: https://efece.ar/wp-content/uploads/efece.ar_.icon_-150x150.jpg
+  customHeadHtml: "<meta name='description' content='Mirá el estado de tus herramientas y servicios para gestionar tu proyecto. El éxito en el mundo digital de hoy en día.'><meta property='og:site_name' content='efece.ar'>"
+ # navbar:
+ #  - title: Status
+ #    href: /
+ #  - title: Web
+ #    href: https://efece.ar
+  
+i18n:
+  activeIncidents: Incidentes activos registrados
+  allSystemsOperational: Todos los sistemas están operativos. 
+  incidentReport: "Ver incidente #$NUMBER →"
+  activeIncidentSummary: Iniciado el $DATE con $POSTS registros
+  incidentTitle: Detalles del incidente $NUMBER
+  incidentDetails: Detalles del incidente
+  incidentFixed: Reparado
+  incidentOngoing: En curso
+  incidentOpenedAt: Abierto el
+  incidentClosedAt: Cerrado el
+  incidentViewOnGitHub: Acceder al GitHub
+  incidentCommentSummary: Publicado el $DATE por $AUTHOR 
+  incidentBack: ← Volver a todos los incidentes 
+  pastIncidents: Incidentes pasados
+  pastIncidentsResolved: Resuelto en $MINUTES minutos con $POSTS intervensiones
+  liveStatus: Estado en vivo 
+  overallUptime: "Tiempo de actividad general: $UPTIME"
+  overallUptimeTitle: Tiempo de actividad general 
+  averageResponseTime: "Tiempo promedio de respuesta: $TIMEms"
+  averageResponseTimeTitle: Respuesta promedio
+  sevelDayResponseTime: 7-day response time
+  responseTimeMs: Tiempo de respuesta (ms)
+  up: En Linea
+  down: Caido
+  degraded: Degradado
+  ms: ms
+  loading: Loading
+  navGitHub: GitHub
+  footer: Adaptación del proyecto [Upptime open source]($REPO), powered by [efece.ar](https://efece.ar/)
+  rateLimitExceededTitle: Excede el límite de velocidad
+  rateLimitExceededIntro: Ha superado el número de solicitudes que puede realizar en una hora, por lo que tendrá que esperar antes de volver a acceder a este sitio web. Alternativamente, puede agregar un token de acceso personal de GitHub para continuar usando este sitio web.
+  rateLimitExceededWhatDoesErrorMean: ¿Qué significa este error? 
+  rateLimitExceededErrorMeaning: Este sitio web utiliza la API de GitHub para acceder a datos en tiempo real sobre el estado de nuestros sitios web. De manera predeterminada, GitHub permite que cada dirección IP realice 60 solicitudes por hora, las que ha consumido.
+  rateLimitExceededErrorHowCanFix: ¿Cómo puedo arreglarlo? 
+  rateLimitExceededErrorFix: Puede esperar otra hora y se restablecerá el límite de su dirección IP. Como alternativa, puede agregar su token de acceso personal de GitHub, que le brinda 5000 solicitudes adicionales por hora. 
+  errorTitle: Ocurrió un error
+  errorIntro: Se produjo un error al intentar obtener los detalles de estado más recientes.
+  errorText: Puedes volver a intentarlo en unos momentos.
+  errorHome: Ir a la pagina principal
+  pastScheduledMaintenance: Mantenimientos programado pasados
+  scheduledMaintenance: Mantenimiento Programado
+  scheduledMaintenanceSummaryStarted: Comenzó el $DATE por $DURATION minutos
+  scheduledMaintenanceSummaryStarts: Comienza el $DATE por $DURATION minutos
+  startedAt: Empezó a las
+  startsAt: Empieza a
+  duration: Duración
+  durationMin: $DURATION minutos
+  incidentCompleted: Terminado
+  incidentScheduled: Programado
 
 # Upptime also supports notifications, assigning issues, and more
 # See https://upptime.js.org/docs/configuration
+
+workflowSchedule:
+  uptime: "*/30 * * * *"
+  responseTime: "*/30 * * * *"
+  summary: "0 */8 * * *"
+  updateTemplate: "0 */8 * * *"
+  updates: "0 3 * * *"
